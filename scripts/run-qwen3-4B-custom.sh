@@ -51,7 +51,8 @@ CKPT_ARGS=(
    --ref-load /root/ckpt/mcore/Qwen3-4B_torch_dist
    --load /root/ckpt/slime/Qwen3-4B_slime/
    --save /root/ckpt/slime/Qwen3-4B_slime/
-   --save-interval 20
+   --ckpt-step 1099
+   --save-interval 100
 )
 
 ROLLOUT_ARGS=(
